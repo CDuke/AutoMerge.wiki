@@ -16,6 +16,7 @@ Default state of "Merge" button
 
 ##comment_format
 Format of comment, which be save to changeset.
+
 Keywords:
 * {OriginalBranch}
 * {OriginalBranchFull}
@@ -26,6 +27,7 @@ Keywords:
 * {OriginalComment}
 * {SourceComment}
 * {FromOriginalToTargetShort}
+
 Default: {FromOriginalToTargetShort} ({OriginalComment})
 
 
