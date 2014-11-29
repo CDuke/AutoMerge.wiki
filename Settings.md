@@ -29,7 +29,7 @@ Keywords:
 * {FromOriginalToTarget}
 * {FromOriginalToTargetFull}
 
-Default: {FromOriginalToTargetShort} ({OriginalComment})
+Default: MERGE {FromOriginalToTargetShort} ({OriginalComment})
 
 
 ##branch_delimeter
