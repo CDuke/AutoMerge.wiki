@@ -13,3 +13,22 @@ Default state of "Merge" button
 * **last** - set last merge operation (e.g. depend of last_operation value)
 * merge - always set only merge mode
 * merge_checkin - always set merge and then checkin mode
+
+##comment_format
+Format of comment, which be save to changeset.
+Keywords:
+* {OriginalBranch}
+* {OriginalBranchFull}
+* {SourceBranch}
+* {SourceBranchFull}
+* {TargetBranch}
+* {TargetBranchFull}
+* {OriginalComment}
+* {SourceComment}
+* {FromOriginalToTargetShort}
+Default: {FromOriginalToTargetShort} ({OriginalComment})
+
+
+##branch_delimeter
+Delimeter which be used in {FromOriginalToTargetShort}
+** -> **
