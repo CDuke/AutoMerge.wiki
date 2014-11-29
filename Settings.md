@@ -17,7 +17,7 @@ Default state of "Merge" button
 ##comment_format
 Format of comment, which be save to changeset.
 
-Keywords:
+Prdifined keywords:
 * {OriginalBranch}
 * {OriginalBranchFull}
 * {SourceBranch}
@@ -29,6 +29,7 @@ Keywords:
 * {FromOriginalToTarget}
 * {FromOriginalToTargetFull}
 
+Another words substituted as is.
 Default: MERGE {FromOriginalToTargetShort} ({OriginalComment})
 
 
