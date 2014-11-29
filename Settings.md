@@ -28,6 +28,8 @@ Prdifined keywords:
 * {SourceComment}
 * {FromOriginalToTarget}
 * {FromOriginalToTargetFull}
+* {SourceChangesetId}
+* {SourceWorkItemIds}
 
 Another words substituted as is.
 Default: MERGE {FromOriginalToTargetShort} ({OriginalComment})
