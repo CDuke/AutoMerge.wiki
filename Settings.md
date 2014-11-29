@@ -26,7 +26,8 @@ Keywords:
 * {TargetBranchFull}
 * {OriginalComment}
 * {SourceComment}
-* {FromOriginalToTargetShort}
+* {FromOriginalToTarget}
+* {FromOriginalToTargetFull}
 
 Default: {FromOriginalToTargetShort} ({OriginalComment})
 
