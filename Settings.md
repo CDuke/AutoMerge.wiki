@@ -5,7 +5,7 @@ Setting store in "~\AppData\Roaming\Visual Studio Auto Merge\automerge.conf" fil
 **Bold** is default value
 
 ##last_operation
-* **merge**- last operation was only merge
+* **merge** - last operation was only merge
 * merge_checkin - last operation was merge and then checkin 
 
 ##merge_operation_default
