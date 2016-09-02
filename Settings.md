@@ -33,7 +33,7 @@ Prdifined keywords:
 * {SourceWorkItemTitles}
 
 Another words substituted as is.
-Default: MERGE {FromOriginalToTargetShort} ({OriginalComment})
+Default: **MERGE {FromOriginalToTargetShort} ({OriginalComment})**
 
 ## comment_format_discard
 Format of comment, which be save to changeset when discard merge.
@@ -43,9 +43,9 @@ Prdifined keywords:
 * {comment_format} - substitute format from comment_format setting
 
 Another words substituted as is.
-Default: DISCARD {comment_format}
+Default: **DISCARD {comment_format}**
 
 
 ##branch_delimeter
 Delimeter which be used in {FromOriginalToTargetShort}
-** -> **
+**->**
