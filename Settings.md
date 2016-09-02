@@ -1,6 +1,6 @@
 #Settings
 
-Setting store in "~\AppData\Roaming\Visual Studio Auto Merge\automerge.conf" file. Use your favorite editor while.
+Setting store in "%AppData%\Visual Studio Auto Merge\automerge.conf" file. Use your favorite editor while.
 
 **Bold** is default value
 
