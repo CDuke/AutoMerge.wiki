@@ -35,7 +35,7 @@ Prdifined keywords:
 Another words substituted as is.
 Default: **MERGE {FromOriginalToTargetShort} ({OriginalComment})**
 
-## comment_format_discard
+##comment_format_discard
 Format of comment, which be save to changeset when discard merge.
 
 Prdifined keywords:
@@ -49,3 +49,7 @@ Default: **DISCARD {comment_format}**
 ##branch_delimeter
 Delimeter which be used in {FromOriginalToTargetShort}
 **->**
+
+##changeset_count_show
+How many recent changeset showing
+Default: **20**
