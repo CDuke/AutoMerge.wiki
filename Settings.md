@@ -51,5 +51,5 @@ Delimeter which be used in {FromOriginalToTargetShort}
 **->**
 
 ##changeset_count_show
-How many recent changeset showing
+How many recent changeset showing.
 Default: **20**
