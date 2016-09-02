@@ -43,6 +43,7 @@ Prdifined keywords:
 * {comment_format} - substitute format from comment_format setting
 
 Another words substituted as is.
+
 Default: **DISCARD {comment_format}**
 
 
@@ -52,4 +53,5 @@ Delimeter which be used in {FromOriginalToTargetShort}
 
 ##changeset_count_show
 How many recent changeset showing.
+
 Default: **20**
