@@ -48,7 +48,7 @@ Default: **DISCARD {comment_format}**
 
 
 ##branch_delimeter
-Delimeter which be used in {FromOriginalToTargetShort}
+Delimeter which be used in {FromOriginalToTarget}
 **->**
 
 ##changeset_count_show
