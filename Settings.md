@@ -17,7 +17,7 @@ Default state of "Merge" button
 ##comment_format
 Format of comment, which be save to changeset.
 
-Prdifined keywords:
+Predifined keywords:
 * {OriginalBranch}
 * {OriginalBranchFull}
 * {SourceBranch}
@@ -33,7 +33,7 @@ Prdifined keywords:
 * {SourceWorkItemTitles}
 
 Another words substituted as is.
-Default: **MERGE {FromOriginalToTargetShort} ({OriginalComment})**
+Default: **MERGE {FromOriginalToTarget} ({OriginalComment})**
 
 ##comment_format_discard
 Format of comment, which be save to changeset when discard merge.
